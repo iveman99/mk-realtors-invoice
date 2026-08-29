@@ -1,0 +1,5 @@
+{
+  "functions": {
+    "app/api/invoice/route.ts": { "includeFiles": "private/source-invoice.pdf" }
+  }
+}
